@@ -1,0 +1,580 @@
+.detail__image {
+    width: 350px;
+    max-width: 90vw;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    margin-top: 12px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+[class*="__container"] {
+    max-width: 1440px;
+    margin: 0 auto;
+    font-family: "Libertinus Serif", serif;
+}
+/* Responsive styles for hero_part */
+.hero_part {
+    width: 100%;
+    background: #fff8f0;
+    padding: 60px 0 40px 0;
+}
+.hero__container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+}
+.hero__container h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    margin: 0;
+    color: #b48a78;
+}
+.hero__container p {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.3rem;
+    color: #6d4c41;
+    margin: 0;
+}
+.hero__image {
+    width: 350px;
+    max-width: 90vw;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+
+
+.hero_part{
+    width: 100%;
+    background-color: rgb(129, 133, 135);
+}
+.hero__container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+.hero__container>h1{
+    font-family: "Dancing Script", cursive;
+    font-size: 64px;
+    font-weight: bold;
+    color: white;
+}
+.hero__container>p{
+    font-family: "Libertinus Serif", serif;
+    font-weight: medium;
+    color: white;
+    font-size: 46px;
+}
+.hero__container>img{
+    width: 700px;
+    height: 700px;
+    object-fit: contain;
+}
+
+.guests_part{
+    width: 100%;
+    background-color: rgb(245, 252, 255);
+}
+
+.guests__container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 16px;
+}
+.guests__container>img{
+    width: 500px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.guestImg {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+}
+
+.guests__container>p{
+    font-family: "Libertinus Serif", serif;
+    font-weight: medium;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    text-align: center;
+}
+
+.date_part{
+    width: 100%;
+    padding: 20px 5px;
+    background-color:  rgb(245, 252, 255);
+}
+
+.date__container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 26px;
+}
+.calendar_part{
+    position: relative;
+}
+.heartImg{
+    position: absolute;
+    left: 47px;
+    top: 234px;
+}
+
+.location_part{
+    width: 100%;
+    background-color: rgb(245, 252, 255) ;
+}
+
+.location__container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.locText{
+    width: 500px;
+    height: 200px;
+    object-fit: contain;
+}
+.location__container>p{
+    font-family: "Libertinus Serif", serif;
+    font-weight: medium;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.locationBold{
+    font-weight: bold;
+    font-size: 28px;
+    color:rgb(37, 39, 53) ;
+}
+
+.restaurant{
+    width: 600px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.locationBtn{
+    background-color: rgb(37, 39, 53);
+    color: white;
+    font-family: "Libertinus Serif", serif;
+    font-size: 24px;
+    padding: 10px 60px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* ===== Location Section ===== */
+.location_part {
+    background-color: rgb(245, 252, 255);
+    padding: 50px 20px;
+    font-family: 'Crimson Text', serif;
+}
+
+/* Container */
+.location__container {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Top icon text image */
+.location__container .locText {
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+.location__container p {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+    margin: 0 auto 20px;
+    max-width: 900px;
+}
+
+.locationBold {
+    font-weight: bold;
+    color: #2a4d69;
+}
+
+/* Restaurant image */
+.location__container .restaurant {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Button */
+.locationBtn {
+    background-color: #2a4d69;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.locationBtn:hover {
+    background-color: #16324f;
+}
+
+/* Timeline container placeholder */
+.time {
+    margin-top: 30px;
+    font-size: 1rem;
+    color: #666;
+}
+
+
+.dressCode{
+    width: 100%;
+    background-color:  rgb(245, 252, 255);
+}
+
+.dressCode__container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:column;
+    gap: 20px;
+}
+
+
+.dressCodeImg{
+    width: 500px;
+    height: 230px;
+    object-fit: contain;
+}
+.dressCode__container>p{
+    font-family: "Libertinus Serif", serif;
+    font-weight: medium;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.colors{
+    display: flex;
+    align-items: center;
+    justify-content: center;gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dressCodeImage{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.dressCodeImage>img{
+    width: 220px;
+    height: 340px;
+    max-width: 45vw;
+    max-height: 60vw;
+    min-width: 120px;
+    min-height: 180px;
+    object-fit: contain;
+}
+
+/* ===== Dress Code Base Styles ===== */
+.dressCode {
+    background-color: rgb(245, 252, 255);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.dressCode__container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.dressCodeImg {
+    max-width: 250px;
+    height: 77px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.dressCode__container p {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.colors {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.colors img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+.dressCodeImage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.dressCodeImage img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+}
+
+.detailsPart{
+    width: 100%;
+    background-color:rgb(245, 252, 255) ;
+}
+
+.detail__container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    padding-bottom: 20px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .dressCodeImg {
+    }
+
+    .dressCode__container p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .colors img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .dressCodeImage img {
+        max-width: 240px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dressCode {
+        padding: 30px 10px;
+    }
+
+    .dressCodeImg {
+        max-width: 160px;
+    }
+
+    .dressCode__container p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .colors {
+        gap: 10px;
+    }
+
+    .colors img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .dressCodeImage {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dressCodeImage img {
+        max-width: 200px;
+    }
+}
+
+
+/* ===== Responsive Design ===== */
+
+/* Tablet and small desktops */
+@media (max-width: 768px) {
+    .location__container p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .locationBtn {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .dressCodeImage {
+        gap: 8px;
+        max-width: 350px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+    .dressCodeImage>img {
+        width: 140px;
+        height: 220px;
+        max-width: 60vw;
+        max-height: 40vw;
+        min-width: 90px;
+        min-height: 140px;
+    }
+}
+
+/* Small tablets & large phones */
+@media (max-width: 600px) {
+
+    .detail__image {
+        width: 98vw;
+        max-width: 98vw;
+        border-radius: 10px;
+    }
+    .hero_part {
+        padding: 32px 0 24px 0;
+    }
+
+    .hero__container {
+        padding: 9px;
+        gap: 8px;
+    }
+
+    .hero__container h1 {
+        font-size: 46px;
+    }
+
+    .hero__container p {
+        font-size: 36px;
+    }
+
+    .hero__image {
+        width: 98vw;
+        max-width: 98vw;
+        border-radius: 10px;
+    }
+
+    .guestImg {
+        width: 300px;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .guests__container > p {
+        font-size: 20px;
+    }
+
+    .date__container > img {
+        width: 300px;
+        height: 200px;
+        object-fit: contain;
+    }
+        .dressCodeImage {
+                gap: 4px;
+                width: 100%;
+                overflow-x: auto;
+                flex-wrap: nowrap;
+        }
+            .dressCodeImage>img {
+                width: 48vw;
+                height: auto;
+                max-width: 180px;
+                min-width: 110px;
+                min-height: 140px;
+                max-height: 40vw;
+        }
+}
+
+/* Large phones */
+@media (max-width: 480px) {
+    .location__container p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .locText {
+        max-width: 140px;
+    }
+
+    .locationBold {
+        font-size: 14px;
+    }
+     .dressCodeImage>{
+        flex-direction: column;
+     }
+}
+
+/* Very small phones */
+@media (max-width: 390px) {
+    .guests__container > img {
+       width: 263px;
+    height: 149px;
+    object-fit: contain;
+    }
+
+    .date__container {
+        gap: 0;
+    }
+
+    .date__container > img {
+        height: 75px;
+    }
+
+    .calendar__image {
+        width: 200px;
+        height: 200px;
+        object-fit: contain;
+    }
+
+    .heartImg {
+        width: 24px;
+        height: 24px;
+        top: 143px;
+        left: 28px;
+    }
+
+    .guestImg {
+        width: 270px;
+        height: 130px;
+    }
+}
